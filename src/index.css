@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-dark text-white antialiased;
+  }
+}
+
+@layer components {
+  .movie-card {
+    @apply relative overflow-hidden rounded-lg bg-darker shadow-lg transition-transform duration-300 hover:scale-105 hover:shadow-2xl;
+  }
+  
+  .btn-primary {
+    @apply bg-secondary hover:bg-opacity-80 text-white font-semibold py-2 px-4 rounded-lg transition-all duration-200;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-secondary to-purple-500 bg-clip-text text-transparent;
+  }
+}
